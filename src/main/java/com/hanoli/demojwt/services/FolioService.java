@@ -202,7 +202,9 @@ public class FolioService {
 	            .orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
 	    folio.setCliente(cliente);
 
-	   
+	    folio.setRutaTicket(null);
+	    folio.setFechaTicket(null);
+
 	    return folioRepository.save(folio);
 	}
 

@@ -260,7 +260,7 @@ public class FolioService {
 	    historialEstatusRepository.save(historial);
 
 	    //LÓGICA ESPECIAL DE CIERRE
-	    if ("CERRADO".equals(nuevoEstatus.getNombre())) {
+	    if ("ENTREGADO".equals(nuevoEstatus.getNombre())) {
 
 	        if (dto.getCierre() == null) {
 	            throw new IllegalArgumentException("Información de cierre requerida");
